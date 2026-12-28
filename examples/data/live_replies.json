@@ -1,0 +1,61 @@
+{
+  "about": "The model's suggestions are saved, not live. They were written by hand for this example, mistakes included. No model was called to make them, and none is called now.",
+  "replies": [
+    {
+      "read": "live_line",
+      "note": "the new price, in words",
+      "prompt_sha256": "1ad7420e011ee5714f778bb5d944b332d34104d965d30efc38f2f2a4a77e618d",
+      "reply": {
+        "line": "The kiosk contract costs forty-eight thousand dollars a year."
+      }
+    },
+    {
+      "read": "live_line",
+      "note": "the old start date, on purpose",
+      "prompt_sha256": "239afda6b05344a7b4d1685d46dc0db4de81aacca5049ca13777d94e99c540d6",
+      "reply": {
+        "line": "The kiosk contract starts on 1 May 2030."
+      }
+    },
+    {
+      "read": "live_line",
+      "note": "a correct line",
+      "prompt_sha256": "01c361717820ce0d8b41811148dad6f396023802fc8b0051ff479b2cb5ed83e5",
+      "reply": {
+        "line": "Harbour operations looks after the new kiosks."
+      }
+    },
+    {
+      "read": "live_line",
+      "note": "leaves out \"yet to be\", on purpose",
+      "prompt_sha256": "51ed56157f097ecede8ce8db774b1ca8ec129a9ada048f446081938ed12bafe8",
+      "reply": {
+        "line": "The card readers are tested in heavy rain."
+      }
+    },
+    {
+      "read": "live_line",
+      "note": "leaves out the condition, on purpose",
+      "prompt_sha256": "ae666a0bc71607fd6a56d418dc213a0d6ece9c391367ba95baa7f4b65fa6ab4b",
+      "reply": {
+        "line": "The old kiosks stay switched on."
+      }
+    },
+    {
+      "read": "live_line",
+      "note": "made up, on purpose",
+      "prompt_sha256": "ed28e03cf14d4e4025321f15f22c0338a9691537453eb9c72b34a5b57c7344ab",
+      "reply": {
+        "line": "The supplier pays for repairs."
+      }
+    },
+    {
+      "read": "live_line",
+      "note": "a promise, on purpose",
+      "prompt_sha256": "b28c5d99c939d5acbe85b47f6a67db9e082eb19678808f6ab2f221709e40af1f",
+      "reply": {
+        "line": "We guarantee a second year."
+      }
+    }
+  ]
+}

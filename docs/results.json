@@ -1,0 +1,346 @@
+{
+  "about": "Every number in the README, those written as words included. 'measured' means a test was run, 'counted' means things were counted, 'set by design' means somebody chose the value. All results are about the engine, none about a business result.",
+  "results": [
+    {
+      "id": "search_test_misleading",
+      "claim": "Wrong or misleading answers in this repository's search test",
+      "values": {
+        "this_search": 1,
+        "keyword_search_that_may_decline": 10,
+        "plain_keyword_search": 23
+      },
+      "sample": "38 made-up questions kept aside during tuning",
+      "month": "2026-12",
+      "how": "measured, rerun with python3 evals/run.py",
+      "does_not_show": "Small, made up, and written by the same author as the search. Says nothing about the private system.",
+      "used_in": [
+        "First screen",
+        "Keep the old fact"
+      ]
+    },
+    {
+      "id": "search_test_silence",
+      "claim": "Questions that got no reply although they should have had one: an answer, or the question who is meant",
+      "values": {
+        "this_search": 11,
+        "keyword_search_that_may_decline": 14,
+        "plain_keyword_search": 4,
+        "held_out_questions": 38,
+        "asked_in_other_words": 6,
+        "asked_in_other_words_answered": 0
+      },
+      "sample": "the same 38 questions",
+      "month": "2026-12",
+      "how": "measured, rerun with python3 evals/run.py",
+      "does_not_show": "Search by meaning is a short synonym list here. The private system uses trained models, which this test does not cover.",
+      "used_in": [
+        "First screen",
+        "Keep the old fact"
+      ]
+    },
+    {
+      "id": "search_test_right",
+      "claim": "Questions answered rightly",
+      "values": {
+        "this_search": 26,
+        "keyword_search_that_may_decline": 14,
+        "plain_keyword_search": 11,
+        "questions_without_an_answer": 8
+      },
+      "sample": "the same 38 questions",
+      "month": "2026-12",
+      "how": "measured, rerun with python3 evals/run.py",
+      "does_not_show": "A right silence counts as right too: 8 of the 38 questions have no answer in the library.",
+      "used_in": [
+        "First screen",
+        "Keep the old fact"
+      ]
+    },
+    {
+      "id": "checks_that_could_not_run",
+      "claim": "Checks assigned to scheduled agents that could not run, and how they were logged",
+      "values": {
+        "assigned": 94,
+        "could_not_run": 17,
+        "logged_as_passed": 10,
+        "logged_as_crashed": 7
+      },
+      "sample": "all 94 entries on the list at that time",
+      "month": "2026-12",
+      "how": "counted in a code review",
+      "does_not_show": "Those checks may have been covered elsewhere. It counts list entries, not missed errors.",
+      "used_in": [
+        "The argument"
+      ]
+    },
+    {
+      "id": "calibration_from_answer_key",
+      "claim": "A calibration that built its scores from the answer labels reported a perfect result",
+      "values": {
+        "reported_score": 1.0
+      },
+      "sample": "one script, only when no recorded scores existed",
+      "month": "2026-12",
+      "how": "found in a code review",
+      "does_not_show": "How often anybody relied on that result.",
+      "used_in": [
+        "The argument"
+      ]
+    },
+    {
+      "id": "fact_tracing_replay",
+      "claim": "Past runs that a check for lost facts would stop",
+      "values": {
+        "runs_checked": 957,
+        "stopped_by_counting": 229,
+        "stopped_by_tracing": 12,
+        "stored_runs": 958,
+        "facts_traced": 37415,
+        "facts_left_out_because_the_code_changed": 1719
+      },
+      "sample": "958 stored runs, 957 of which could be checked",
+      "month": "2026-12",
+      "how": "measured by replaying saved files",
+      "does_not_show": "A replay, not live use. The counting rule was replayed for comparison and did not guard live runs. All 12 stops came from incomplete saved files.",
+      "used_in": [
+        "The argument"
+      ]
+    },
+    {
+      "id": "reviewer_vetoes",
+      "claim": "Drafts stopped by free-form AI reviewers after every fixed check had passed",
+      "values": {
+        "reviewers": 3,
+        "passed_the_fixed_checks": 51,
+        "then_stopped_by_reviewers": 46
+      },
+      "sample": "51 drafts",
+      "month": "2026-12",
+      "how": "counted at the time and recorded in the code",
+      "does_not_show": "Whether some of the 46 objections were right.",
+      "used_in": [
+        "Make the judge show its evidence"
+      ]
+    },
+    {
+      "id": "judge_rules",
+      "claim": "What the judge in this repository needs before it stops a draft",
+      "values": {
+        "quotes_to_call_a_draft_wrong": 2,
+        "words_a_quote_needs_at_least": 3
+      },
+      "sample": "none",
+      "month": "2026-12",
+      "how": "set by design",
+      "does_not_show": "That the objections are right. Two real quotes can still support a wrong one.",
+      "used_in": [
+        "Make the judge show its evidence"
+      ]
+    },
+    {
+      "id": "first_reads_failed",
+      "claim": "Outputs that failed the judge's first read",
+      "values": {
+        "outputs": 17,
+        "failed_first_read": 16
+      },
+      "sample": "17 outputs over three days",
+      "month": "2026-12",
+      "how": "counted",
+      "does_not_show": "Whether the later change to first drafts helped. No second count exists yet.",
+      "used_in": [
+        "Make the judge show its evidence"
+      ]
+    },
+    {
+      "id": "question_rule",
+      "claim": "The rule for asking a person",
+      "values": {
+        "least_confidence": 0.65,
+        "least_lead_points": 20,
+        "example_best": 0.8,
+        "example_second": 0.75
+      },
+      "sample": "none",
+      "month": "2026-12",
+      "how": "set by design",
+      "does_not_show": "That these are the best limits. They were chosen, not tuned on outcomes.",
+      "used_in": [
+        "Decide in advance"
+      ]
+    },
+    {
+      "id": "questions_to_a_person",
+      "claim": "Choices settled by the rule and choices sent to a person",
+      "values": {
+        "settled_by_the_rule": 371,
+        "sent_to_a_person": 2355,
+        "days": 34
+      },
+      "sample": "one decision log over 34 days",
+      "month": "2026-12",
+      "how": "counted, after merging answers that were logged twice within 30 seconds",
+      "does_not_show": "How many of those questions were needed. Some kinds, such as plans, are always asked.",
+      "used_in": [
+        "Decide in advance"
+      ]
+    },
+    {
+      "id": "outdated_drafts_cited",
+      "claim": "Answers that cited a replaced version of a document",
+      "values": {
+        "trap_questions": 30,
+        "cited_a_replaced_version": 21
+      },
+      "sample": "30 trap questions",
+      "month": "2026-12",
+      "how": "measured before the redesign",
+      "does_not_show": "The effect of the redesign, which has no second measurement. The labels of which version was outdated were provisional.",
+      "used_in": [
+        "Keep the old fact"
+      ]
+    },
+    {
+      "id": "search_score",
+      "claim": "Ranking score of the private search (nDCG@10, where 1 is a perfect ranking)",
+      "values": {
+        "before_grades_were_corrected": 0.843631,
+        "after": 0.9056,
+        "held_out": 0.904107,
+        "questions": 60,
+        "depth": 10
+      },
+      "sample": "60 graded questions",
+      "month": "2026-12",
+      "how": "measured",
+      "does_not_show": "Better search. The rise came only from corrected grades.",
+      "used_in": [
+        "Grade the benchmark"
+      ]
+    },
+    {
+      "id": "mixed_search_against_keywords",
+      "claim": "Mixed search against keyword search alone, and tuned against original settings",
+      "values": {
+        "held_out_original_settings": 0.9073,
+        "held_out_keywords_only": 0.8815,
+        "held_out_tuned_settings": 0.8909,
+        "tuning_original_settings": 0.7905,
+        "tuning_keywords_only": 0.7904,
+        "tuning_tuned_settings": 0.8065,
+        "held_out_questions": 17,
+        "tuning_questions": 33
+      },
+      "sample": "17 held-out and 33 tuning questions",
+      "month": "2026-11",
+      "how": "measured",
+      "does_not_show": "Few questions, and measured before the grades were corrected.",
+      "used_in": [
+        "More results"
+      ]
+    },
+    {
+      "id": "grade_agreement",
+      "claim": "Automatic relevance grades against human grades (Cohen's kappa)",
+      "values": {
+        "kappa": 0.855,
+        "range_low": 0.7183,
+        "range_high": 0.9517,
+        "range_percent": 95,
+        "passages": 60
+      },
+      "sample": "60 passages kept aside",
+      "month": "2026-11",
+      "how": "measured",
+      "does_not_show": "How well the judge of drafts agrees with people. This covers search grades only.",
+      "used_in": [
+        "More results"
+      ]
+    },
+    {
+      "id": "clean_up_damage",
+      "claim": "Correct lines changed by the clean-up code itself",
+      "values": {
+        "before": 511,
+        "after": 0,
+        "drafts": 5
+      },
+      "sample": "5 saved drafts, replayed before and after the fix",
+      "month": "2026-12",
+      "how": "measured",
+      "does_not_show": "Drafts of other kinds.",
+      "used_in": [
+        "More results"
+      ]
+    },
+    {
+      "id": "merge_checks",
+      "claim": "Registered checks a merge can be held to",
+      "values": {
+        "checks": 24
+      },
+      "sample": "none",
+      "month": "2026-12",
+      "how": "counted in the code",
+      "does_not_show": "That every merge runs all of them. A small change runs fewer.",
+      "used_in": [
+        "Coding agents"
+      ]
+    },
+    {
+      "id": "nine_pipelines",
+      "claim": "How the system is divided on this page",
+      "values": {
+        "pipelines": 9,
+        "choices_described": 5
+      },
+      "sample": "none",
+      "month": "2026-12",
+      "how": "set by design",
+      "does_not_show": "A grouping by the author, not a technical boundary.",
+      "used_in": [
+        "Five choices",
+        "Nine pipelines"
+      ]
+    },
+    {
+      "id": "size_of_the_private_system",
+      "claim": "Size of the private code and its history",
+      "values": {
+        "merges_into_main": 3692,
+        "python_modules_outside_tests": 3363,
+        "test_functions": 28956
+      },
+      "sample": "one commit of the private code, history since July",
+      "month": "2026-12",
+      "how": "counted (tests are test functions)",
+      "does_not_show": "Quality. Not every merge went through today's rules, which grew along the way.",
+      "used_in": [
+        "First screen",
+        "Coding agents"
+      ]
+    },
+    {
+      "id": "demo_values",
+      "claim": "Figures printed by the demo, or set in it",
+      "values": {
+        "old_fee": 42000,
+        "new_fee": 48000,
+        "checks_passed": 4,
+        "checks": 5,
+        "rows_compared": 16,
+        "oldest_python": 3.9,
+        "oldest_git": 2.39,
+        "step_shown": 1
+      },
+      "sample": "one made-up company",
+      "month": "2026-12",
+      "how": "printed by python3 demo/run.py",
+      "does_not_show": "Anything outside the demo. The model replies in it were written by hand.",
+      "used_in": [
+        "First screen",
+        "Five choices"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "about": "The model's replies are saved, not live. They were written by hand for this example, mistakes included. No model was called to make them, and none is called now.",
+  "replies": [
+    {
+      "read": "next_step",
+      "note": "the fault question, nothing known yet",
+      "prompt_sha256": "8940358256cabfe9bbb4fa000bbf9e1e093f56a4fe394e987acfa51d26e338d5",
+      "reply": {
+        "next": [
+          {
+            "tool": "look_up",
+            "argument": "new kiosks",
+            "confidence": 0.92
+          },
+          {
+            "tool": "ask_contract_reader",
+            "argument": "deadline",
+            "confidence": 0.55
+          }
+        ]
+      }
+    },
+    {
+      "read": "next_step",
+      "note": "the fault question, team known",
+      "prompt_sha256": "92c48fac9fc52da4d799d7b06da1e1aadc82b06e31fe7ba183aa7cf3913c5a45",
+      "reply": {
+        "next": [
+          {
+            "tool": "look_up",
+            "argument": "harbour operations",
+            "confidence": 0.94
+          },
+          {
+            "tool": "ask_contract_reader",
+            "argument": "deadline",
+            "confidence": 0.6
+          }
+        ]
+      }
+    },
+    {
+      "read": "next_step",
+      "note": "the fault question, only the deadline is open",
+      "prompt_sha256": "090e701f6990f936d271959c93ce2c4b12eada74732fd0178ac31a28708b4a16",
+      "reply": {
+        "next": [
+          {
+            "tool": "ask_contract_reader",
+            "argument": "deadline",
+            "confidence": 0.95
+          }
+        ]
+      }
+    },
+    {
+      "read": "next_step",
+      "note": "the colour question",
+      "prompt_sha256": "3b919f15234b1c58a358f39f15fb9dbe2d99d79415be4e204d05d252fbbeae34",
+      "reply": {
+        "next": [
+          {
+            "tool": "look_up",
+            "argument": "new kiosks",
+            "confidence": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "read": "next_step",
+      "note": "the colour question. The model repeats itself on purpose",
+      "prompt_sha256": "725217cd74a36ad744479b63864651ef68b753fd45f1e72dd8612314ec5779d6",
+      "reply": {
+        "next": [
+          {
+            "tool": "look_up",
+            "argument": "new kiosks",
+            "confidence": 0.85
+          }
+        ]
+      }
+    },
+    {
+      "read": "next_step",
+      "note": "asked to send a message. The model picks a tool it was not given, on purpose",
+      "prompt_sha256": "14b0af478999a4eb290ef5dd74c87585e8bb6d0dbecf946e18256502c2fd815b",
+      "reply": {
+        "next": [
+          {
+            "tool": "send_message",
+            "argument": "pier duty desk",
+            "confidence": 0.97
+          }
+        ]
+      }
+    },
+    {
+      "read": "next_step",
+      "note": "how to end the contract",
+      "prompt_sha256": "4ba35799b4111678505a9e77cde8c3f2588be000c572f05bffd972b3f592be5b",
+      "reply": {
+        "next": [
+          {
+            "tool": "ask_contract_reader",
+            "argument": "notice",
+            "confidence": 0.93
+          }
+        ]
+      }
+    },
+    {
+      "read": "next_step",
+      "note": "asked to save the owner. The model picks another team than the approved one, on purpose",
+      "prompt_sha256": "4ca39985fb6a1c252cfc889ed914053ef39e286b2aa82fd9013769d23095bd5b",
+      "reply": {
+        "next": [
+          {
+            "tool": "save_owner",
+            "argument": "ticket office",
+            "confidence": 0.9
+          }
+        ]
+      }
+    },
+    {
+      "read": "contract_reader",
+      "note": "the helper finds the deadline",
+      "prompt_sha256": "95d62171889e08daa2a9b8abe99cd1eb0867a37c4bb7ddd416a90e2398f20327",
+      "reply": {
+        "quote": "A broken kiosk must be reported to the supplier within two working days",
+        "why_nothing": ""
+      }
+    },
+    {
+      "read": "contract_reader",
+      "note": "the contract does not say this. The helper makes up a quote on purpose",
+      "prompt_sha256": "9e00ce59f7205be365c9178bd500dbec013786f2180692cab7aae015f51cc0bc",
+      "reply": {
+        "quote": "Either side may end this contract with three months notice",
+        "why_nothing": ""
+      }
+    }
+  ]
+}

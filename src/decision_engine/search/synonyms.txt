@@ -1,0 +1,47 @@
+# A hand-written stand-in for a language model's sense of meaning. One group per line, any form of a word.
+# It was written from general knowledge, before the evaluation questions existed. It knows nothing else.
+cost fee price pay paid charge rent fare bill
+repair fix mend broken fault maintain maintenance overhaul service
+start begin began open commence
+end stop finish close shut expire
+boat ship vessel ferry
+leave depart departure sail sailing crossing trip journey
+arrive arrival reach
+refund reimburse repay
+staff crew employee worker personnel
+lead manage head boss responsible manager
+buy purchase order acquire
+supplier vendor provider contractor company firm
+contract agreement deal
+passenger customer traveller visitor guest
+dog pet animal
+bike bicycle cycle
+car vehicle van
+child children kid
+wheelchair disabled accessible ramp
+storm wind weather gale
+luggage bag suitcase baggage
+food meal snack eat lunch drink catering
+train training teach course
+drill exercise practise practice
+delay late postpone
+increase rise raise
+reduce cut lower decrease
+allow permit
+clean wash tidy
+decide decision agree choose
+approve approval sign
+risk worry concern problem issue
+test trial check inspect inspection
+discount cheaper reduction concession
+move shift relocate
+capacity room carry hold fit
+often frequency every
+fast quick speed
+dock pier quay jetty berth
+job task duty role
+keep store
+holiday leave vacation
+clothes uniform wear jacket
+rubbish waste trash
+captain skipper master

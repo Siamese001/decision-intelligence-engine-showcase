@@ -1,0 +1,580 @@
+{
+  "held_out": {
+    "systems": {
+      "full search": {
+        "questions": 38,
+        "right": 26,
+        "misleading": 1,
+        "too_silent": 11,
+        "gave_a_known_trap": 0,
+        "right_by_kind": {
+          "same words": {
+            "right": 5,
+            "questions": 6
+          },
+          "other words": {
+            "right": 0,
+            "questions": 6
+          },
+          "two passages": {
+            "right": 5,
+            "questions": 6
+          },
+          "old version trap": {
+            "right": 5,
+            "questions": 6
+          },
+          "shared first name": {
+            "right": 3,
+            "questions": 6
+          },
+          "no answer": {
+            "right": 8,
+            "questions": 8
+          }
+        },
+        "ranking": {
+          "questions": 28,
+          "ndcg_at_10": 0.8245,
+          "reciprocal_rank": 0.7976,
+          "answer_in_first_5": 25
+        }
+      },
+      "plain keyword search": {
+        "questions": 38,
+        "right": 11,
+        "misleading": 23,
+        "too_silent": 4,
+        "gave_a_known_trap": 5,
+        "right_by_kind": {
+          "same words": {
+            "right": 6,
+            "questions": 6
+          },
+          "other words": {
+            "right": 0,
+            "questions": 6
+          },
+          "two passages": {
+            "right": 0,
+            "questions": 6
+          },
+          "old version trap": {
+            "right": 1,
+            "questions": 6
+          },
+          "shared first name": {
+            "right": 3,
+            "questions": 6
+          },
+          "no answer": {
+            "right": 1,
+            "questions": 8
+          }
+        },
+        "ranking": {
+          "questions": 28,
+          "ndcg_at_10": 0.5967,
+          "reciprocal_rank": 0.514,
+          "answer_in_first_5": 18
+        }
+      },
+      "keyword search that can decline": {
+        "questions": 38,
+        "right": 14,
+        "misleading": 10,
+        "too_silent": 14,
+        "gave_a_known_trap": 4,
+        "right_by_kind": {
+          "same words": {
+            "right": 5,
+            "questions": 6
+          },
+          "other words": {
+            "right": 0,
+            "questions": 6
+          },
+          "two passages": {
+            "right": 0,
+            "questions": 6
+          },
+          "old version trap": {
+            "right": 1,
+            "questions": 6
+          },
+          "shared first name": {
+            "right": 1,
+            "questions": 6
+          },
+          "no answer": {
+            "right": 7,
+            "questions": 8
+          }
+        },
+        "ranking": {
+          "questions": 28,
+          "ndcg_at_10": 0.5967,
+          "reciprocal_rank": 0.514,
+          "answer_in_first_5": 18
+        }
+      },
+      "full search without meaning": {
+        "questions": 38,
+        "right": 25,
+        "misleading": 1,
+        "too_silent": 12,
+        "gave_a_known_trap": 0,
+        "right_by_kind": {
+          "same words": {
+            "right": 5,
+            "questions": 6
+          },
+          "other words": {
+            "right": 0,
+            "questions": 6
+          },
+          "two passages": {
+            "right": 4,
+            "questions": 6
+          },
+          "old version trap": {
+            "right": 5,
+            "questions": 6
+          },
+          "shared first name": {
+            "right": 3,
+            "questions": 6
+          },
+          "no answer": {
+            "right": 8,
+            "questions": 8
+          }
+        },
+        "ranking": {
+          "questions": 28,
+          "ndcg_at_10": 0.7612,
+          "reciprocal_rank": 0.7321,
+          "answer_in_first_5": 23
+        }
+      },
+      "full search without links": {
+        "questions": 38,
+        "right": 21,
+        "misleading": 1,
+        "too_silent": 16,
+        "gave_a_known_trap": 0,
+        "right_by_kind": {
+          "same words": {
+            "right": 5,
+            "questions": 6
+          },
+          "other words": {
+            "right": 0,
+            "questions": 6
+          },
+          "two passages": {
+            "right": 0,
+            "questions": 6
+          },
+          "old version trap": {
+            "right": 5,
+            "questions": 6
+          },
+          "shared first name": {
+            "right": 3,
+            "questions": 6
+          },
+          "no answer": {
+            "right": 8,
+            "questions": 8
+          }
+        },
+        "ranking": {
+          "questions": 28,
+          "ndcg_at_10": 0.7429,
+          "reciprocal_rank": 0.6703,
+          "answer_in_first_5": 23
+        }
+      },
+      "full search without reranking": {
+        "questions": 38,
+        "right": 20,
+        "misleading": 1,
+        "too_silent": 17,
+        "gave_a_known_trap": 0,
+        "right_by_kind": {
+          "same words": {
+            "right": 5,
+            "questions": 6
+          },
+          "other words": {
+            "right": 0,
+            "questions": 6
+          },
+          "two passages": {
+            "right": 0,
+            "questions": 6
+          },
+          "old version trap": {
+            "right": 4,
+            "questions": 6
+          },
+          "shared first name": {
+            "right": 3,
+            "questions": 6
+          },
+          "no answer": {
+            "right": 8,
+            "questions": 8
+          }
+        },
+        "ranking": {
+          "questions": 28,
+          "ndcg_at_10": 0.7266,
+          "reciprocal_rank": 0.6503,
+          "answer_in_first_5": 24
+        }
+      },
+      "full search without the version rule": {
+        "questions": 38,
+        "right": 21,
+        "misleading": 5,
+        "too_silent": 12,
+        "gave_a_known_trap": 4,
+        "right_by_kind": {
+          "same words": {
+            "right": 5,
+            "questions": 6
+          },
+          "other words": {
+            "right": 0,
+            "questions": 6
+          },
+          "two passages": {
+            "right": 4,
+            "questions": 6
+          },
+          "old version trap": {
+            "right": 1,
+            "questions": 6
+          },
+          "shared first name": {
+            "right": 3,
+            "questions": 6
+          },
+          "no answer": {
+            "right": 8,
+            "questions": 8
+          }
+        },
+        "ranking": {
+          "questions": 28,
+          "ndcg_at_10": 0.7533,
+          "reciprocal_rank": 0.6994,
+          "answer_in_first_5": 25
+        }
+      }
+    },
+    "full_search_against": {
+      "plain keyword search": {
+        "only_full_search_right": 18,
+        "only_baseline_right": 3,
+        "chance": 0.0015
+      },
+      "keyword search that can decline": {
+        "only_full_search_right": 12,
+        "only_baseline_right": 0,
+        "chance": 0.0005
+      }
+    }
+  },
+  "tuning": {
+    "systems": {
+      "full search": {
+        "questions": 38,
+        "right": 28,
+        "misleading": 0,
+        "too_silent": 10,
+        "gave_a_known_trap": 0,
+        "right_by_kind": {
+          "same words": {
+            "right": 6,
+            "questions": 6
+          },
+          "other words": {
+            "right": 0,
+            "questions": 6
+          },
+          "two passages": {
+            "right": 5,
+            "questions": 6
+          },
+          "old version trap": {
+            "right": 5,
+            "questions": 6
+          },
+          "shared first name": {
+            "right": 4,
+            "questions": 6
+          },
+          "no answer": {
+            "right": 8,
+            "questions": 8
+          }
+        },
+        "ranking": {
+          "questions": 28,
+          "ndcg_at_10": 0.8296,
+          "reciprocal_rank": 0.7973,
+          "answer_in_first_5": 25
+        }
+      },
+      "plain keyword search": {
+        "questions": 38,
+        "right": 10,
+        "misleading": 24,
+        "too_silent": 4,
+        "gave_a_known_trap": 6,
+        "right_by_kind": {
+          "same words": {
+            "right": 5,
+            "questions": 6
+          },
+          "other words": {
+            "right": 1,
+            "questions": 6
+          },
+          "two passages": {
+            "right": 0,
+            "questions": 6
+          },
+          "old version trap": {
+            "right": 0,
+            "questions": 6
+          },
+          "shared first name": {
+            "right": 3,
+            "questions": 6
+          },
+          "no answer": {
+            "right": 1,
+            "questions": 8
+          }
+        },
+        "ranking": {
+          "questions": 28,
+          "ndcg_at_10": 0.5629,
+          "reciprocal_rank": 0.473,
+          "answer_in_first_5": 17
+        }
+      },
+      "keyword search that can decline": {
+        "questions": 38,
+        "right": 15,
+        "misleading": 5,
+        "too_silent": 18,
+        "gave_a_known_trap": 3,
+        "right_by_kind": {
+          "same words": {
+            "right": 5,
+            "questions": 6
+          },
+          "other words": {
+            "right": 0,
+            "questions": 6
+          },
+          "two passages": {
+            "right": 0,
+            "questions": 6
+          },
+          "old version trap": {
+            "right": 0,
+            "questions": 6
+          },
+          "shared first name": {
+            "right": 2,
+            "questions": 6
+          },
+          "no answer": {
+            "right": 8,
+            "questions": 8
+          }
+        },
+        "ranking": {
+          "questions": 28,
+          "ndcg_at_10": 0.5629,
+          "reciprocal_rank": 0.473,
+          "answer_in_first_5": 17
+        }
+      },
+      "full search without meaning": {
+        "questions": 38,
+        "right": 27,
+        "misleading": 0,
+        "too_silent": 11,
+        "gave_a_known_trap": 0,
+        "right_by_kind": {
+          "same words": {
+            "right": 6,
+            "questions": 6
+          },
+          "other words": {
+            "right": 0,
+            "questions": 6
+          },
+          "two passages": {
+            "right": 4,
+            "questions": 6
+          },
+          "old version trap": {
+            "right": 5,
+            "questions": 6
+          },
+          "shared first name": {
+            "right": 4,
+            "questions": 6
+          },
+          "no answer": {
+            "right": 8,
+            "questions": 8
+          }
+        },
+        "ranking": {
+          "questions": 28,
+          "ndcg_at_10": 0.8029,
+          "reciprocal_rank": 0.7839,
+          "answer_in_first_5": 24
+        }
+      },
+      "full search without links": {
+        "questions": 38,
+        "right": 23,
+        "misleading": 0,
+        "too_silent": 15,
+        "gave_a_known_trap": 0,
+        "right_by_kind": {
+          "same words": {
+            "right": 6,
+            "questions": 6
+          },
+          "other words": {
+            "right": 0,
+            "questions": 6
+          },
+          "two passages": {
+            "right": 0,
+            "questions": 6
+          },
+          "old version trap": {
+            "right": 5,
+            "questions": 6
+          },
+          "shared first name": {
+            "right": 4,
+            "questions": 6
+          },
+          "no answer": {
+            "right": 8,
+            "questions": 8
+          }
+        },
+        "ranking": {
+          "questions": 28,
+          "ndcg_at_10": 0.7765,
+          "reciprocal_rank": 0.7244,
+          "answer_in_first_5": 25
+        }
+      },
+      "full search without reranking": {
+        "questions": 38,
+        "right": 21,
+        "misleading": 0,
+        "too_silent": 17,
+        "gave_a_known_trap": 0,
+        "right_by_kind": {
+          "same words": {
+            "right": 5,
+            "questions": 6
+          },
+          "other words": {
+            "right": 0,
+            "questions": 6
+          },
+          "two passages": {
+            "right": 0,
+            "questions": 6
+          },
+          "old version trap": {
+            "right": 4,
+            "questions": 6
+          },
+          "shared first name": {
+            "right": 4,
+            "questions": 6
+          },
+          "no answer": {
+            "right": 8,
+            "questions": 8
+          }
+        },
+        "ranking": {
+          "questions": 28,
+          "ndcg_at_10": 0.7146,
+          "reciprocal_rank": 0.6215,
+          "answer_in_first_5": 24
+        }
+      },
+      "full search without the version rule": {
+        "questions": 38,
+        "right": 23,
+        "misleading": 5,
+        "too_silent": 10,
+        "gave_a_known_trap": 5,
+        "right_by_kind": {
+          "same words": {
+            "right": 6,
+            "questions": 6
+          },
+          "other words": {
+            "right": 0,
+            "questions": 6
+          },
+          "two passages": {
+            "right": 5,
+            "questions": 6
+          },
+          "old version trap": {
+            "right": 0,
+            "questions": 6
+          },
+          "shared first name": {
+            "right": 4,
+            "questions": 6
+          },
+          "no answer": {
+            "right": 8,
+            "questions": 8
+          }
+        },
+        "ranking": {
+          "questions": 28,
+          "ndcg_at_10": 0.7489,
+          "reciprocal_rank": 0.6884,
+          "answer_in_first_5": 25
+        }
+      }
+    },
+    "full_search_against": {
+      "plain keyword search": {
+        "only_full_search_right": 20,
+        "only_baseline_right": 2,
+        "chance": 0.0001
+      },
+      "keyword search that can decline": {
+        "only_full_search_right": 14,
+        "only_baseline_right": 1,
+        "chance": 0.001
+      }
+    }
+  }
+}

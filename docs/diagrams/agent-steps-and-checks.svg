@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 392" role="img" aria-labelledby="title desc">
+  <title id="title">Five things an agent does, and the check after each one</title>
+  <desc id="desc">Five steps in a row: propose facts, draft a recap, choose between answers, save the fact, answer a question. Below each step is the check that follows it, and below that what happens when the check fails: thrown out, sent back, a person is asked, undone, or no answer is given.</desc>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16px; fill: #1f2937; text-anchor: middle; }
+    .row { font-size: 15px; font-weight: 600; fill: #4b5563; text-anchor: start; }
+    .strong { font-weight: 600; }
+    .panel { fill: #f8fafc; stroke: #d1d5db; }
+    .agent { fill: #dbeafe; stroke: #3b82f6; }
+    .check { fill: #ffffff; stroke: #15803d; stroke-width: 2; }
+    .fail { fill: #fef3c7; stroke: #b45309; stroke-dasharray: 5 4; }
+    .line { stroke: #6b7280; stroke-width: 2; fill: none; }
+    .head { fill: #6b7280; }
+    .small { font-size: 13px; fill: #4b5563; text-anchor: start; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e5e7eb; }
+      .row, .small { fill: #9ca3af; }
+      .panel { fill: #10182a; stroke: #37415b; }
+      .agent { fill: #1e3a5f; stroke: #60a5fa; }
+      .check { fill: #0b1220; stroke: #4ade80; }
+      .fail { fill: #3b2a0a; stroke: #fbbf24; }
+      .line { stroke: #9ca3af; }
+      .head { fill: #9ca3af; }
+    }
+  </style>
+  <rect class="panel" x="1" y="1" width="998" height="390" rx="14"/>
+  <text class="row" x="22" y="62">The agent</text>
+  <text class="row" x="22" y="82">does this</text>
+  <text class="row" x="22" y="184">A check</text>
+  <text class="row" x="22" y="204">then asks</text>
+  <text class="row" x="22" y="311">If the</text>
+  <text class="row" x="22" y="331">answer is no</text>
+
+  <!-- step 1 -->
+  <rect class="agent" x="136" y="32" width="150" height="70" rx="10"/>
+  <text class="strong" x="211" y="62">Proposes facts</text>
+  <text x="211" y="84">from a meeting</text>
+  <path class="line" d="M288 67 h10"/>
+  <path class="head" d="M297 61 v12 l9 -6 z"/>
+  <path class="line" d="M211 102 V138"/>
+  <path class="head" d="M205 137 h12 l-6 11 z"/>
+  <rect class="check" x="136" y="150" width="150" height="78" rx="10"/>
+  <text x="211" y="184">Was the quote</text>
+  <text x="211" y="206">really said?</text>
+  <path class="line" d="M211 228 V276"/>
+  <path class="head" d="M205 275 h12 l-6 11 z"/>
+  <text class="small" x="221" y="258">no</text>
+  <rect class="fail" x="136" y="288" width="150" height="56" rx="10"/>
+  <text class="strong" x="211" y="322">Thrown out</text>
+
+  <!-- step 2 -->
+  <rect class="agent" x="308" y="32" width="150" height="70" rx="10"/>
+  <text class="strong" x="383" y="62">Drafts a recap</text>
+  <text x="383" y="84">of what was said</text>
+  <path class="line" d="M460 67 h10"/>
+  <path class="head" d="M469 61 v12 l9 -6 z"/>
+  <path class="line" d="M383 102 V138"/>
+  <path class="head" d="M377 137 h12 l-6 11 z"/>
+  <rect class="check" x="308" y="150" width="150" height="78" rx="10"/>
+  <text x="383" y="184">Does it get past</text>
+  <text x="383" y="206">the judge?</text>
+  <path class="line" d="M383 228 V276"/>
+  <path class="head" d="M377 275 h12 l-6 11 z"/>
+  <text class="small" x="393" y="258">no</text>
+  <rect class="fail" x="308" y="288" width="150" height="56" rx="10"/>
+  <text class="strong" x="383" y="322">Sent back</text>
+
+  <!-- step 3 -->
+  <rect class="agent" x="480" y="32" width="150" height="70" rx="10"/>
+  <text class="strong" x="555" y="62">Chooses between</text>
+  <text x="555" y="84">two answers</text>
+  <path class="line" d="M632 67 h10"/>
+  <path class="head" d="M641 61 v12 l9 -6 z"/>
+  <path class="line" d="M555 102 V138"/>
+  <path class="head" d="M549 137 h12 l-6 11 z"/>
+  <rect class="check" x="480" y="150" width="150" height="78" rx="10"/>
+  <text x="555" y="184">Sure enough, and</text>
+  <text x="555" y="206">clearly ahead?</text>
+  <path class="line" d="M555 228 V276"/>
+  <path class="head" d="M549 275 h12 l-6 11 z"/>
+  <text class="small" x="565" y="258">no</text>
+  <rect class="fail" x="480" y="288" width="150" height="56" rx="10"/>
+  <text class="strong" x="555" y="322">Asks a person</text>
+
+  <!-- step 4 -->
+  <rect class="agent" x="652" y="32" width="150" height="70" rx="10"/>
+  <text class="strong" x="727" y="62">Saves the fact</text>
+  <text x="727" y="84">to the database</text>
+  <path class="line" d="M804 67 h10"/>
+  <path class="head" d="M813 61 v12 l9 -6 z"/>
+  <path class="line" d="M727 102 V138"/>
+  <path class="head" d="M721 137 h12 l-6 11 z"/>
+  <rect class="check" x="652" y="150" width="150" height="78" rx="10"/>
+  <text x="727" y="184">Do five checks on</text>
+  <text x="727" y="206">the file agree?</text>
+  <path class="line" d="M727 228 V276"/>
+  <path class="head" d="M721 275 h12 l-6 11 z"/>
+  <text class="small" x="737" y="258">no</text>
+  <rect class="fail" x="652" y="288" width="150" height="56" rx="10"/>
+  <text class="strong" x="727" y="322">Undone</text>
+
+  <!-- step 5 -->
+  <rect class="agent" x="824" y="32" width="150" height="70" rx="10"/>
+  <text class="strong" x="899" y="62">Answers</text>
+  <text x="899" y="84">a question</text>
+  <path class="line" d="M899 102 V138"/>
+  <path class="head" d="M893 137 h12 l-6 11 z"/>
+  <rect class="check" x="824" y="150" width="150" height="78" rx="10"/>
+  <text x="899" y="184">Does a current</text>
+  <text x="899" y="206">source cover it?</text>
+  <path class="line" d="M899 228 V276"/>
+  <path class="head" d="M893 275 h12 l-6 11 z"/>
+  <text class="small" x="909" y="258">no</text>
+  <rect class="fail" x="824" y="288" width="150" height="56" rx="10"/>
+  <text class="strong" x="899" y="322">Gives no answer</text>
+
+  <text class="small" x="136" y="372">If the answer is yes, the step counts.</text>
+</svg>

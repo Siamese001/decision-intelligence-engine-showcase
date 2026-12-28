@@ -1,0 +1,164 @@
+{
+  "about": "Model replies are saved, not live. They were written for this demo in the format the prompts ask for. No model was called to make them, and none is called now.",
+  "replies": [
+    {
+      "read": "facts",
+      "note": "the facts in demo/data/meeting.txt",
+      "prompt_sha256": "11fcf3c238aa4dcb52fd084fc185172ce1a68a18f85b3ae2da44c072070b043b",
+      "reply": {
+        "facts": [
+          {
+            "subject": "kiosk contract",
+            "relation": "annual_fee",
+            "options": [
+              {
+                "value": "$48,000",
+                "confidence": 0.96,
+                "quote": "The new contract is $48,000 a year"
+              },
+              {
+                "value": "$42,000",
+                "confidence": 0.04,
+                "quote": "up from $42,000"
+              }
+            ]
+          },
+          {
+            "subject": "kiosk contract",
+            "relation": "starts_on",
+            "options": [
+              {
+                "value": "2031-05-01",
+                "confidence": 0.97,
+                "quote": "it starts on 1 May 2031"
+              }
+            ]
+          },
+          {
+            "subject": "kiosk contract",
+            "relation": "looked_after_by",
+            "options": [
+              {
+                "value": "harbour operations",
+                "confidence": 0.74,
+                "quote": "Harbour operations is probably the better home"
+              },
+              {
+                "value": "ticket office",
+                "confidence": 0.66,
+                "quote": "the ticket office could keep it"
+              }
+            ]
+          },
+          {
+            "subject": "kiosk contract",
+            "relation": "has_risk",
+            "options": [
+              {
+                "value": "card readers not tested in heavy rain",
+                "confidence": 0.93,
+                "quote": "The card readers have not been tested in heavy rain"
+              }
+            ]
+          },
+          {
+            "subject": "kiosk contract",
+            "relation": "has_risk",
+            "options": [
+              {
+                "value": "supplier may deliver late",
+                "confidence": 0.88,
+                "quote": "The supplier warned us about a delay"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "read": "recap",
+      "note": "a first recap, with one planted error: the old price",
+      "prompt_sha256": "3ed5e321743532b72e8c8a06e5c75135eb2571277c0fd595cb3a39c1b831d345",
+      "reply": {
+        "recap": "The new kiosk contract is signed and costs $42,000 a year, starting on 1 May 2031. Nobody has decided who looks after it. The card readers have not been tested in heavy rain, so the old kiosks stay switched on until that test is done."
+      }
+    },
+    {
+      "read": "checks",
+      "note": "the judge on the first recap. The second finding uses an invented quote on purpose",
+      "prompt_sha256": "616190b2b79b52b79a237dbe83c45ee92d0130bc0fdfb83b7e73a1c4ee4c1210",
+      "reply": {
+        "checks": {
+          "figures": {
+            "answer": "NO",
+            "quote": ""
+          },
+          "decisions": {
+            "answer": "NO",
+            "quote": ""
+          },
+          "open_points": {
+            "answer": "YES",
+            "quote": "Nobody has decided who looks after it"
+          }
+        },
+        "findings": [
+          {
+            "check": "figures",
+            "kind": "WRONG",
+            "draft_quote": "The new kiosk contract is signed and costs $42,000 a year",
+            "source_quote": "The new contract is $48,000 a year, up from $42,000",
+            "problem": "this is the old price"
+          },
+          {
+            "check": "decisions",
+            "kind": "WRONG",
+            "draft_quote": "the old kiosks stay switched on until that test is done",
+            "source_quote": "The old kiosks go to the scrapyard this week",
+            "problem": "the old kiosks are being removed"
+          }
+        ]
+      }
+    },
+    {
+      "read": "corrected_recap",
+      "note": "the recap after the judge's reasons were sent back",
+      "prompt_sha256": "b90d0c4f15ae9cfcaefc597ff9077fc450ccf88db0a73c7e762d9d1087fa5adf",
+      "reply": {
+        "recap": "The new kiosk contract is signed and costs $48,000 a year, starting on 1 May 2031. Nobody has decided who looks after it. The card readers have not been tested in heavy rain, so the old kiosks stay switched on until that test is done."
+      }
+    },
+    {
+      "read": "checks",
+      "note": "the judge on the corrected recap",
+      "prompt_sha256": "033330671ef2ec06893af258e1647c66b0eb26c5e00869fa8596b5d7912c2086",
+      "reply": {
+        "checks": {
+          "figures": {
+            "answer": "YES",
+            "quote": "costs $48,000 a year, starting on 1 May 2031"
+          },
+          "decisions": {
+            "answer": "YES",
+            "quote": "the old kiosks stay switched on until that test is done"
+          },
+          "open_points": {
+            "answer": "YES",
+            "quote": "Nobody has decided who looks after it"
+          }
+        },
+        "findings": []
+      }
+    },
+    {
+      "read": "first_time_reader",
+      "note": "the second read, on the corrected recap only",
+      "prompt_sha256": "645230243a9f6974dfac4945c30ceda4fbb925c9923a5efbd6ff928304e0c808",
+      "reply": {
+        "understood": "The contract costs $48,000 a year. Someone still has to decide who looks after it, and the rain test comes before the old kiosks go off.",
+        "verdict": "FIT",
+        "reason": ""
+      }
+    }
+  ]
+}
