@@ -94,7 +94,7 @@ The private system now compares each merge a benchmark covers with the version b
 Letting each coding agent merge its own work is faster, but nobody can read 3,363 Python modules line by line. So every merge now has to earn its place. The rules grew along the way, and not every earlier merge met them:
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["Agent works in<br/>its own folder"] --> B["Leases files,<br/>joins one queue"]
     B --> C["Trial merge<br/>in memory"]
     C --> D{"Up to 24 checks,<br/>by risk"}
@@ -133,7 +133,7 @@ Every number on this page is in [docs/results.json](docs/results.json) with its 
 ## What is in this repository
 
 - **Trimmed from the private code:** four of the five write checks, the rule for asking a person, learning from answers, the judge's evidence rule, parts of search.
-- **Stricter here than in the private system:** the fifth write check compares every row. The private one counts rows per table, which is faster on a large database but would miss the quiet edit shown above. And the live helper only repeats stored statements word for word.
+- **Given back to the private system:** writing this version showed me weak spots in the private one. Its fifth write check only counted rows per table and would have missed the quiet edit shown above. It now compares the rows themselves, except in listed cases such as repair jobs that rewrite whole tables. Its live helper could turn "has yet to be signed" into "is signed". Now a dropped word holds the line back unless it is known to be harmless. The helper here only repeats stored statements word for word.
 - **Rewritten, much smaller:** undo, fact versions, the agent loop, the live helper, the merge order.
 - **Made up:** the company, its people and all demo figures. The model replies were written by hand, not recorded.
 - **Left out:** speech, document intake, access control, tracing, review screens and all private data.
